@@ -1,0 +1,7 @@
+const name = "Gold Essang";
+const age = 25; // change if needed
+const favoriteLanguage = "JavaScript";
+
+console.log("Name:", name);
+console.log("Age:", age);
+console.log("Favorite Programming Language:", favoriteLanguage);
